@@ -1,5 +1,5 @@
-[Card]: As a user, I would like to know how to play the game, so I can know how to win and play.
+[Card]: As a user, I want click "deal" button to get 4 new cards, so that I can continue to play this game.
 
-[Conversation]: A panel on the side next to the game board will have a "How To" section that will explain the rules of the game.
+[Conversation]: Since this game need 4 cards to continue when there is no anymore move. Therefore, the "deal" button should give me 4 new cards when I click it.
 
-[Confirmation]: A panel on the side next to the game board will have a "How To" section that will explain the rules of the game.
+[Confirmation]: I will add functions to "deal" button to let user get 4 new cards.
