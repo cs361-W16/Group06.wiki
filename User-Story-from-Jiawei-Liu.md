@@ -1,5 +1,5 @@
-[Card]: As a player, I want to a deal button so that I can get 4 new cards to play game. 
+[Card]: As a user, I would like to know how to play the game, so I can know how to win and play.
 
-[Conversation]: Based on the rules of Ace Up, I need 4 card to start play game. Programmer need set a "deal" button on the board to let user continue play the game. 
+[Conversation]: A panel on the side next to the game board will have a "How To" section that will explain the rules of the game.
 
-[Confirmation]: I will create a deal function with Java and link it to the website button "deal". Once the user click that button, 4 new cards will appear.
+[Confirmation]: A panel on the side next to the game board will have a "How To" section that will explain the rules of the game.
