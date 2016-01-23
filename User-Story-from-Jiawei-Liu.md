@@ -1,5 +1,5 @@
-[Card]: As a user, I want click "deal" button to get 4 new cards, so that I can continue to play this game.
+[Card]: As a programmer, I want to move the card from deck to board, so that I can start the operation on the board.
 
-[Conversation]: Since this game need 4 cards to continue when there is no anymore move. Therefore, the "deal" button should give me 4 new cards when I click it.
+[Conversation]: Since this game need cards on the board. Therefore, there should be some cards on the board, so next operation can be continued.
 
-[Confirmation]: I will add functions to "deal" button to let user get 4 new cards.
+[Confirmation]: I will write functions about deal and receive to move cards to board.  
