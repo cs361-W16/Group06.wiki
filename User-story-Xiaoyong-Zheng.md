@@ -1,6 +1,6 @@
-[Card]: AS a user, I want a button can swap card to empty slot that make users can get more scores
+[Card]: AS a programmer, I want Java to html that I can Java's class and variables in JavaScript.
 
 
-[Conversation]: In this game, there are four columns which can store cards, when a columns is empty, we can swap a card to this slot. I want to create some buttons use to swap cards.   
+[Conversation]: In this game, there are 54 cards we created in Java, and this is deal button, when users click deal button, dealing cards from Java to html table.  
 
-[Confirmation]: I will add for buttons in the table called "swap1, swap2 swap3 swap4", and then add functions to swap cards to empty slot.
+[Confirmation]: I will deal with how link Java to JavaScript, make our groups can use Java class and variables directly.
